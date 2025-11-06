@@ -1,3 +1,0 @@
-# apathy-catcher
-
-1
